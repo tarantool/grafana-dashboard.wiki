@@ -42,9 +42,9 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - [x] **lj_gc_memory** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - **lj_gc_total** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), deprecated, replaced with **lj_gc_memory**)
 - [x] **lj_gc_allocated** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [ ] **tnt_info_memory_tx**
+- [ ] **tnt_info_memory_tx** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_index** (decided not to support: superseded by slab, vinyl and space metrics)
-- [ ] **tnt_info_memory_net**
+- [ ] **tnt_info_memory_net** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_cache** (decided not to support: superseded by vinyl metrics)
 - **tnt_info_memory_data** (decided not to support: superseded by slab, vinyl and space metrics)
 - [x] **tnt_info_memory_lua** ([#54](https://github.com/tarantool/grafana-dashboard/issues/54))
@@ -52,7 +52,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - **tnt_net_sent_rps** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56), deprecated, superseded by **tnt_net_sent_total**)
 - [x] **tnt_net_received_total** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_received_rps** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56), deprecated, superseded by **tnt_net_received_total**)
-- [ ] **tnt_net_connections_total**
+- [ ] **tnt_net_connections_total** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_net_connections_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_connections_rps** (deprecated, superseded by **tnt_net_connections_total**)
 - [x] **tnt_net_requests_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
@@ -68,7 +68,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - **tnt_replication_replica_\*_lsn** (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_replication_master_\*_lsn** (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_runtime_lua** (decided not to support: same as **tnt_info_memory_lua**)
-- [ ] **tnt_runtime_used**
+- [ ] **tnt_runtime_used** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_slab_quota_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_arena_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_items_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
