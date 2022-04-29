@@ -99,7 +99,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_vinyl_memory_tuple_cache** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_memory_level0** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [ ] **tnt_vinyl_memory_page_index** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
-- [x] **tnt_vinyl_memory_bloom_filter** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
+- [ ] **tnt_vinyl_memory_bloom_filter** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_vinyl_scheduler_tasks** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_scheduler_dump_time** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_scheduler_dump_count** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86), deprecated, to be replaced with **tnt_vinyl_scheduler_dump_total** as part of [#133](https://github.com/tarantool/grafana-dashboard/issues/133))
