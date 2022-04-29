@@ -20,7 +20,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - **tnt_info_vclock**  (decided not to support: doesn't seem useful for visualization)
 - [x] **tnt_replication_\*_lag** ([#57](https://github.com/tarantool/grafana-dashboard/issues/57), to be replaced with **tnt_replication_lag** as part of [#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [ ] **tnt_replication_lag** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
-- [ ] **tnt_replication_status** ([#124](https://github.com/tarantool/grafana-dashboard/issues/124))
+- [ ] **tnt_replication_status** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [ ] **tnt_read_only** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **lj_jit_snap_restore** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - [x] **lj_jit_trace_num** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
@@ -58,10 +58,10 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_net_requests_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - [x] **tnt_net_requests_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_requests_rps** (deprecated, superseded by **tnt_net_requests_total**)
-- [ ] **tnt_net_requests_in_progress_total**
-- [ ] **tnt_net_requests_in_progress_current**
-- [ ] **tnt_net_requests_in_stream_queue_total**
-- [ ] **tnt_net_requests_in_stream_queue_current**
+- [ ] **tnt_net_requests_in_progress_total** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
+- [ ] **tnt_net_requests_in_progress_current** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
+- [ ] **tnt_net_requests_in_stream_queue_total** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
+- [ ] **tnt_net_requests_in_stream_queue_current** ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_stats_op_total** ([386be0a6](https://github.com/tarantool/grafana-dashboard/commit/386be0a6bc0848c0f23a19a09dd983dc42df0b9b), [#66](https://github.com/tarantool/grafana-dashboard/issues/66))
 - **tnt_stats_op_rps** (deprecated, superseded by **tnt_stats_op_total**)
 - **tnt_replication_lsn** (decided not to support: doesn't seem useful for visualization)
