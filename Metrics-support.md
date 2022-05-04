@@ -1,4 +1,4 @@
-Last update: 29.04.2022 ([bc2b0b03](https://github.com/tarantool/grafana-dashboard/commit/bc2b0b03c089f1ca6fae851befb0a28efc54a271)).
+Last update: 04.05.2022 ([c85fec08](https://github.com/tarantool/grafana-dashboard/commit/c85fec082cb38c28b4a499733067096752d0f2c2)).
 
 # tarantool/metrics
 
@@ -42,9 +42,9 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - [x] **lj_gc_memory** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - **lj_gc_total** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), deprecated, replaced with **lj_gc_memory**)
 - [x] **lj_gc_allocated** ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [ ] **tnt_info_memory_tx** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [x] **tnt_info_memory_tx** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_index** (decided not to support: superseded by slab, vinyl and space metrics)
-- [ ] **tnt_info_memory_net** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [x] **tnt_info_memory_net** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_cache** (decided not to support: superseded by vinyl metrics)
 - **tnt_info_memory_data** (decided not to support: superseded by slab, vinyl and space metrics)
 - [x] **tnt_info_memory_lua** ([#54](https://github.com/tarantool/grafana-dashboard/issues/54))
@@ -52,7 +52,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - **tnt_net_sent_rps** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56), deprecated, superseded by **tnt_net_sent_total**)
 - [x] **tnt_net_received_total** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_received_rps** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56), deprecated, superseded by **tnt_net_received_total**)
-- [ ] **tnt_net_connections_total** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [x] **tnt_net_connections_total** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_net_connections_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_connections_rps** (deprecated, superseded by **tnt_net_connections_total**)
 - [x] **tnt_net_requests_current** ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
@@ -68,7 +68,7 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - **tnt_replication_replica_\*_lsn** (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_replication_master_\*_lsn** (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_runtime_lua** (decided not to support: same as **tnt_info_memory_lua**)
-- [ ] **tnt_runtime_used** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [ ] **tnt_runtime_used** ([#140](https://github.com/tarantool/grafana-dashboard/issues/140))
 - [x] **tnt_slab_quota_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_arena_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_items_size** ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
@@ -98,8 +98,8 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_vinyl_tx_read_views** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_memory_tuple_cache** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_memory_level0** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
-- [ ] **tnt_vinyl_memory_page_index** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
-- [ ] **tnt_vinyl_memory_bloom_filter** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [x] **tnt_vinyl_memory_page_index** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
+- [x] **tnt_vinyl_memory_bloom_filter** ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_vinyl_scheduler_tasks** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_scheduler_dump_time** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_scheduler_dump_count** ([#86](https://github.com/tarantool/grafana-dashboard/pull/86), deprecated, to be replaced with **tnt_vinyl_scheduler_dump_total** as part of [#133](https://github.com/tarantool/grafana-dashboard/issues/133))
