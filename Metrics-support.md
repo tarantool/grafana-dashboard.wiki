@@ -1,4 +1,4 @@
-Last update: 05.05.2022 ([15af73f4](https://github.com/tarantool/grafana-dashboard/commit/15af73f45f33f27dbac40985918a8630acd28687)).
+Last update: 17.05.2022 ([d1c8e5b6](https://github.com/tarantool/grafana-dashboard/commit/d1c8e5b66cd7faa7d4ae42a6aa11f05f7a41c2fa)).
 
 # tarantool/metrics
 
@@ -110,9 +110,9 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 
 # tarantool/crud
 
-Based on [tarantool/crud 0.11.0](https://github.com/tarantool/metrics/releases/tag/0.11.0).
+Based on [tarantool/crud 0.11.1](https://github.com/tarantool/metrics/releases/tag/0.11.1).
 
-- [ ] **tnt_crud_stats**, **tnt_crud_stats_sum**, **tnt_crud_stats_count**
-- [ ] **tnt_crud_map_reduces**
-- [ ] **tnt_crud_tuples_fetched**
-- [ ] **tnt_crud_tuples_lookup**
+- [x] **tnt_crud_stats**, **tnt_crud_stats_sum**, **tnt_crud_stats_count**
+- [x] **tnt_crud_map_reduces**
+- [x] **tnt_crud_tuples_fetched**
+- [x] **tnt_crud_tuples_lookup**
