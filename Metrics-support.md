@@ -1,4 +1,4 @@
-Last update: 22.06.2022 ([e2c0be9c](https://github.com/tarantool/grafana-dashboard/commit/e2c0be9c11de624fa4d3bd86be60a08eb7b6c449)).
+Last update: 24.06.2022 ([0c623e0f](https://github.com/tarantool/grafana-dashboard/commit/0c623e0fae8e526976ed70da5e5f5a6640856275)).
 
 Format is as follows.
 - [x] **<metric_name>**: see *<section_name>/<panel_name>* panel (<linked_issue>, <related_comment>)
@@ -174,13 +174,13 @@ Based on [tarantool/tdg2 2.5.0](https://github.com/tarantool/tdg2/releases/tag/2
 - **tdg_kafka_topic_partitions_ls_offset**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
 - **tdg_kafka_topic_partitions_consumer_lag**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
 - **tdg_kafka_topic_partitions_consumer_lag_stored**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
-- [ ] **tdg_kafka_topic_partitions_txmsgs** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
-- [ ] **tdg_kafka_topic_partitions_txbytes** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
-- [ ] **tdg_kafka_topic_partitions_rxmsgs** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
-- [ ] **tdg_kafka_topic_partitions_rxbytes** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partitions_txmsgs**: see *TDG Kafka topics statistics/Partition messages sent* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partitions_txbytes**: see *TDG Kafka topics statistics/Partition message bytes sent* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partitions_rxmsgs**: see *TDG Kafka topics statistics/Partition messages consumed* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partitions_rxbytes**: see *TDG Kafka topics statistics/Partition message bytes consumed* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
 - **tdg_kafka_topic_partitions_msgs** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155), decided not to support: superseded by **tdg_kafka_topic_partitions_txmsgs** and **tdg_kafka_topic_partitions_rxmsgs**)
-- [ ] **tdg_kafka_topic_partition_rx_ver_drops** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
-- [ ] **tdg_kafka_topic_partition_msgs_inflight** ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partition_rx_ver_drops**: see *TDG Kafka topics statistics/Partition messages dropped* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
+- [x] **tdg_kafka_topic_partition_msgs_inflight**: see *TDG Kafka topics statistics/Partition messages in flight* panel ([#155](https://github.com/tarantool/grafana-dashboard/issues/155))
 - **tdg_kafka_topic_partitions_next_ack_seq**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
 - **tdg_kafka_topic_partitions_next_err_seq**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
 - **tdg_kafka_topic_partitions_acked_msgid**: unsupported ([#134](https://github.com/tarantool/grafana-dashboard/issues/134), decided not to support: doesn't seem useful for visualization)
