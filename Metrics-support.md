@@ -1,4 +1,4 @@
-Last update: 24.06.2022 ([0c623e0f](https://github.com/tarantool/grafana-dashboard/commit/0c623e0fae8e526976ed70da5e5f5a6640856275)).
+Last update: 19.07.2022 ([184bc6f7](https://github.com/tarantool/grafana-dashboard/commit/184bc6f7bdd5c83d684555986fb2296d66fa921c)).
 
 Format is as follows.
 - [x] **<metric_name>**: see *<section_name>/<panel_name>* panel (<linked_issue>, <related_comment>)
@@ -114,12 +114,21 @@ Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/release
 
 # tarantool/crud
 
-Based on [tarantool/crud 0.11.1](https://github.com/tarantool/metrics/releases/tag/0.11.1).
+Based on [tarantool/crud 0.11.1](https://github.com/tarantool/crud/releases/tag/0.11.1).
 
 - [x] **tnt_crud_stats**, **tnt_crud_stats_sum**, **tnt_crud_stats_count**: see *CRUD module statistics/SELECT success requests*, *CRUD module statistics/SELECT success requests latency*, *CRUD module statistics/SELECT error requests*, *CRUD module statistics/SELECT error requests latency*, *CRUD module statistics/SELECT tuples fetched*, *CRUD module statistics/SELECT tuples lookup*, *CRUD module statistics/INSERT success requests*, *CRUD module statistics/INSERT success requests latency*, *CRUD module statistics/INSERT error requests*, *CRUD module statistics/INSERT error requests latency*, *CRUD module statistics/REPLACE success requests*, *CRUD module statistics/REPLACE success requests latency*, *CRUD module statistics/REPLACE error requests*, *CRUD module statistics/REPLACE error requests latency*, *CRUD module statistics/UPSERT success requests*, *CRUD module statistics/UPSERT success requests latency*, *CRUD module statistics/UPSERT error requests*, *CRUD module statistics/UPSERT error requests latency*, *CRUD module statistics/UPDATE success requests*, *CRUD module statistics/UPDATE success requests latency*, *CRUD module statistics/UPDATE error requests*, *CRUD module statistics/UPDATE error requests latency*, *CRUD module statistics/DELETE success requests*, *CRUD module statistics/DELETE success requests latency*, *CRUD module statistics/DELETE error requests*, *CRUD module statistics/DELETE error requests latency*, *CRUD module statistics/COUNT success requests*, *CRUD module statistics/COUNT success requests latency*, *CRUD module statistics/COUNT error requests*, *CRUD module statistics/COUNT error requests latency*, *CRUD module statistics/GET success requests*, *CRUD module statistics/GET success requests latency*, *CRUD module statistics/GET error requests*, *CRUD module statistics/GET error requests latency*, *CRUD module statistics/BORDERS success requests*, *CRUD module statistics/BORDERS success requests latency*, *CRUD module statistics/BORDERS error requests*, *CRUD module statistics/BORDERS error requests latency*, *CRUD module statistics/LEN success requests*, *CRUD module statistics/LEN success requests latency*, *CRUD module statistics/LEN error requests*, *CRUD module statistics/LEN error requests latency*, *CRUD module statistics/TRUNCATE success requests*, *CRUD module statistics/TRUNCATE success requests latency*, *CRUD module statistics/TRUNCATE error requests*, *CRUD module statistics/TRUNCATE error requests latency* panels ([#143](https://github.com/tarantool/grafana-dashboard/pull/143))
 - [x] **tnt_crud_map_reduces**: see *CRUD module statistics/Map reduce SELECT requests* panel ([#143](https://github.com/tarantool/grafana-dashboard/pull/143))
 - [x] **tnt_crud_tuples_fetched**: see *CRUD module statistics/ SELECT tuples fetched* panel ([#143](https://github.com/tarantool/grafana-dashboard/pull/143))
 - [x] **tnt_crud_tuples_lookup**: see *CRUD module statistics/ SELECT tuples lookup* panel ([#143](https://github.com/tarantool/grafana-dashboard/pull/143))
+
+# tarantool/expirationd
+
+Based on [tarantool/expirationd 1.2.0](https://github.com/tarantool/expirationd/releases/tag/1.2.0).
+
+- [x] **expirationd_checked_count**: see *expirationd module statistics/Tuples checked* panel ([#162](https://github.com/tarantool/grafana-dashboard/pull/162))
+- [x] **expirationd_expired_count**: see *expirationd module statistics/Tuples expired* panel ([#162](https://github.com/tarantool/grafana-dashboard/pull/162))
+- [x] **expirationd_restarts**: see *expirationd module statistics/Restart count* panel ([#162](https://github.com/tarantool/grafana-dashboard/pull/162))
+- [x] **expirationd_working_time**: see *expirationd module statistics/Operation time* panel ([#162](https://github.com/tarantool/grafana-dashboard/pull/162))
 
 # tarantool/tdg2
 
