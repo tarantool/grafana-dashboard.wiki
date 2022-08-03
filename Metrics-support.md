@@ -1,4 +1,4 @@
-Last update: 19.07.2022 ([184bc6f7](https://github.com/tarantool/grafana-dashboard/commit/184bc6f7bdd5c83d684555986fb2296d66fa921c)).
+Last update: 03.08.2022 ([595ad3c7](https://github.com/tarantool/grafana-dashboard/commit/595ad3c7114fb9bd88cf7e2a743f72a887ae3ecf)).
 
 Format is as follows.
 - [x] **<metric_name>**: see *<section_name>/<panel_name>* panel (<linked_issue>, <related_comment>)
@@ -7,7 +7,7 @@ Format is as follows.
 
 # tarantool/metrics
 
-Based on [tarantool/metrics 0.13.0](https://github.com/tarantool/metrics/releases/tag/0.13.0).
+Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/releases/tag/0.14.0).
 
 - [x] **tnt_clock_delta**: see *Cluster overview/Instances clock delta* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_cpu_user_time**: see *Tarantool CPU statistics/CPU user time* panel ([#71](https://github.com/tarantool/grafana-dashboard/issues/71))
