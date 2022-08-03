@@ -1,4 +1,4 @@
-Last update: 03.08.2022 ([595ad3c7](https://github.com/tarantool/grafana-dashboard/commit/595ad3c7114fb9bd88cf7e2a743f72a887ae3ecf)).
+Last update: 03.08.2022 ([8a11235e](https://github.com/tarantool/grafana-dashboard/commit/8a11235e5a2293d271b1a60feb351c6107e64364)).
 
 Format is as follows.
 - [x] **<metric_name>**: see *<section_name>/<panel_name>* panel (<linked_issue>, <related_comment>)
@@ -52,7 +52,7 @@ Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_info_memory_net**: see *Tarantool network activity/Net memory* panel ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_cache**: unsupported (decided not to support: superseded by vinyl metrics)
 - **tnt_info_memory_data**: unsupported (decided not to support: superseded by slab, vinyl and space metrics)
-- [x] **tnt_info_memory_lua**: see *Tarantool runtime overview/Lua runtime memory* panel ([#54](https://github.com/tarantool/grafana-dashboard/issues/54))
+- [x] **tnt_info_memory_lua**: see *Tarantool runtime overview/Lua memory* panel ([#54](https://github.com/tarantool/grafana-dashboard/issues/54), [#140](https://github.com/tarantool/grafana-dashboard/issues/140))
 - [x] **tnt_net_sent_total**: see *Tarantool network activity/Data sent* panel ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
 - **tnt_net_sent_rps**: unsupported ([#56](https://github.com/tarantool/grafana-dashboard/issues/56), deprecated, superseded by **tnt_net_sent_total**)
 - [x] **tnt_net_received_total**: see *Tarantool network activity/Data received* panel ([#56](https://github.com/tarantool/grafana-dashboard/issues/56))
@@ -72,7 +72,7 @@ Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/release
 - **tnt_replication_replica_\*_lsn**: unsupported (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_replication_master_\*_lsn**: unsupported (deprecated, superseded by **tnt_replication_lsn**)
 - **tnt_runtime_lua**: unsupported (decided not to support: same as **tnt_info_memory_lua**)
-- [ ] **tnt_runtime_used** ([#140](https://github.com/tarantool/grafana-dashboard/issues/140))
+- [x] **tnt_runtime_used**: see *Tarantool runtime overview/Runtime arena memory ([#140](https://github.com/tarantool/grafana-dashboard/issues/140))
 - [x] **tnt_slab_quota_size**: see *Tarantool memtx allocation overview/Slab allocator memory limit (quota_size)* panel ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_arena_size**: see *Tarantool memtx allocation overview/Allocated for tuples and indexes (arena_size)* panel ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
 - [x] **tnt_slab_items_size**: see *Tarantool memtx allocation overview/Allocated for tuples (items_size)* panel ([82ae335d](https://github.com/tarantool/grafana-dashboard/commit/82ae335d28609ca97a49e54b5c93dd293bd617e4))
@@ -100,8 +100,8 @@ Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_vinyl_tx_rollback**: see *Tarantool vinyl statistics/Vinyl tx rollback rate* panel ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_tx_conflict**: see *Tarantool vinyl statistics/Vinyl tx conflict rate* panel ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
 - [x] **tnt_vinyl_tx_read_views**: see *Tarantool vinyl statistics/Vinyl read views* panel ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
-- [ ] **tnt_vinyl_memory_tuple_cache** ([#154](https://github.com/tarantool/grafana-dashboard/issues/154))
-- [ ] **tnt_vinyl_memory_level0**: ([#154](https://github.com/tarantool/grafana-dashboard/issues/154))
+- [x] **tnt_vinyl_memory_tuple_cache**: see *Tarantool vinyl statistics/Tuples cache memory* ([#154](https://github.com/tarantool/grafana-dashboard/issues/154))
+- [x] **tnt_vinyl_memory_level0**: see *Tarantool vinyl statistics/Level 0 memory* ([#154](https://github.com/tarantool/grafana-dashboard/issues/154))
 - [x] **tnt_vinyl_memory_page_index**: see *Tarantool vinyl statistics/Index memory* panel ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_vinyl_memory_bloom_filter**: see *Tarantool vinyl statistics/Bloom filter memory* panel ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - [x] **tnt_vinyl_scheduler_tasks**: see *Tarantool vinyl statistics/Vinyl scheduler tasks in progress* panel ([#86](https://github.com/tarantool/grafana-dashboard/pull/86))
