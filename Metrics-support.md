@@ -1,4 +1,4 @@
-Last update: 03.08.2022 ([8a11235e](https://github.com/tarantool/grafana-dashboard/commit/8a11235e5a2293d271b1a60feb351c6107e64364)).
+Last update: 18.08.2022 ([9cbeaef0](https://github.com/tarantool/grafana-dashboard/commit/9cbeaef0bb0dfda3f6aea6e10b2d2c8ff389ab7a)).
 
 Format is as follows.
 - [x] **<metric_name>**: see *<section_name>/<panel_name>* panel (<linked_issue>, <related_comment>)
@@ -7,7 +7,7 @@ Format is as follows.
 
 # tarantool/metrics
 
-Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/releases/tag/0.14.0).
+Based on [tarantool/metrics 0.15.0](https://github.com/tarantool/metrics/releases/tag/0.15.0).
 
 - [x] **tnt_clock_delta**: see *Cluster overview/Instances clock delta* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_cpu_user_time**: see *Tarantool CPU statistics/CPU user time* panel ([#71](https://github.com/tarantool/grafana-dashboard/issues/71))
@@ -27,26 +27,38 @@ Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_replication_lag**: see *Cluster overview/Tarantool replication lag* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_replication_status**: see *Cluster overview/Tarantool replication status* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_read_only**: see *Cluster overview/Tarantool instance status* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
-- [x] **lj_jit_snap_restore**: see *Tarantool LuaJit statistics/Snap restores* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
+- [x] **lj_jit_snap_restore**: see *Tarantool LuaJit statistics/Snap restores* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_jit_snap_restore_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
 - [x] **lj_jit_trace_num**: see *Tarantool LuaJit statistics/JIT traces written* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_jit_trace_abort**: see *Tarantool LuaJit statistics/JIT traces aborted* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
+- [x] **lj_jit_trace_abort**: see *Tarantool LuaJit statistics/JIT traces aborted* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75, will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179)))
+- [ ] **lj_jit_trace_abort_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
 - [x] **lj_jit_mcode_size**: see *Tarantool LuaJit statistics/Machine code areas* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_strhash_hit**: see *Tarantool LuaJit statistics/Strings interned* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_strhash_miss**: see *Tarantool LuaJit statistics/Strings allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_atomic**: see *Tarantool LuaJit statistics/GC steps (atomic)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_sweepstring**: see *Tarantool LuaJit statistics/GC steps (sweepstring)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_finalize**: see *Tarantool LuaJit statistics/GC steps (finalize)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_sweep**: see *Tarantool LuaJit statistics/GC steps (sweep)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_propagate**: see *Tarantool LuaJit statistics/GC steps (propagate)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_steps_pause**: see *Tarantool LuaJit statistics/GC steps (pause)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
+- [x] **lj_strhash_hit**: see *Tarantool LuaJit statistics/Strings interned* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_strhash_hit_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_strhash_miss**: see *Tarantool LuaJit statistics/Strings allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_strhash_miss_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_atomic**: see *Tarantool LuaJit statistics/GC steps (atomic)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_atomic_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_sweepstring**: see *Tarantool LuaJit statistics/GC steps (sweepstring)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_sweepstring_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_finalize**: see *Tarantool LuaJit statistics/GC steps (finalize)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_finalize_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_sweep**: see *Tarantool LuaJit statistics/GC steps (sweep)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_sweep_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_propagate**: see *Tarantool LuaJit statistics/GC steps (propagate)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_propagate_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [x] **lj_gc_steps_pause**: see *Tarantool LuaJit statistics/GC steps (pause)* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_steps_pause_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
 - [x] **lj_gc_strnum**: see *Tarantool LuaJit statistics/String objects allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - [x] **lj_gc_tabnum**: see *Tarantool LuaJit statistics/Table objects allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - [x] **lj_gc_cdatanum**: see *Tarantool LuaJit statistics/cdata objects allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - [x] **lj_gc_udatanum**: see *Tarantool LuaJit statistics/userdata objects allocated* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
-- [x] **lj_gc_freed**: see *Tarantool LuaJit statistics/Freed Lua memory* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
+- [x] **lj_gc_freed**: see *Tarantool LuaJit statistics/Freed Lua memory* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_freed_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
 - [x] **lj_gc_memory**: see *Tarantool LuaJit statistics/Current Lua memory* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
 - **lj_gc_total**: unsupported ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), deprecated, replaced with **lj_gc_memory**)
-- [x] **lj_gc_allocated**: see *Tarantool LuaJit statistics/Allocated Lua memory* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75))
+- [x] **lj_gc_allocated**: see *Tarantool LuaJit statistics/Allocated Lua memory* panel ([#75](https://github.com/tarantool/grafana-dashboard/issues/75), will be removed in [#179](https://github.com/tarantool/grafana-dashboard/issues/179))
+- [ ] **lj_gc_allocated_total** ([#179](https://github.com/tarantool/grafana-dashboard/issues/179))
 - [x] **tnt_info_memory_tx**: see *Tarantool runtime overview/Transactions memory* panel ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
 - **tnt_info_memory_index**: unsupported (decided not to support: superseded by slab, vinyl and space metrics)
 - [x] **tnt_info_memory_net**: see *Tarantool network activity/Net memory* panel ([#137](https://github.com/tarantool/grafana-dashboard/issues/137))
@@ -110,6 +122,15 @@ Based on [tarantool/metrics 0.14.0](https://github.com/tarantool/metrics/release
 - [x] **tnt_vinyl_scheduler_dump_total**: see *Tarantool vinyl statistics/Vinyl scheduler dump count rate* panel ([#133](https://github.com/tarantool/grafana-dashboard/issues/133))
 - [x] **tnt_cartridge_issues**: see *Cluster overview/Cartridge warning issues*, *Cluster overview/Cartridge critical issues* panels ([#55](https://github.com/tarantool/grafana-dashboard/pull/55))
 - **tnt_cartridge_cluster_issues**: unsupported (decided not to support: superseded by **tnt_cartridge_issues**)
+- [ ] **tnt_cartridge_failover_trigger_total**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_synchro_queue_owner**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_synchro_queue_term**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_synchro_queue_len**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_synchro_queue_busy**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_election_state**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_election_vote**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_election_leader**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
+- [ ] **tnt_synchro_queue_owner**: ([#178](https://github.com/tarantool/grafana-dashboard/issues/178))
 - [x] **http_server_request_latency**, **http_server_request_latency_sum**, **http_server_request_latency_count**: see *Tarantool HTTP statistics/Success requests (code 2xx)*, *Tarantool HTTP statistics/Error requests (code 4xx)* *Tarantool HTTP statistics/Error requests (code 5xx)* *Tarantool HTTP statistics/Success requests latency (code 2xx)* *Tarantool HTTP statistics/Error requests latency (code 4xx)* *Tarantool HTTP statistics/Error requests latency (code 5xx)* ([dbb3374f](https://github.com/tarantool/grafana-dashboard/commit/dbb3374f214aaa069e5574960afd65f44f5ae0cd))
 
 # tarantool/crud
